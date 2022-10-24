@@ -11,7 +11,8 @@
 
 <img width="1320" alt="details page 1 done" src="https://user-images.githubusercontent.com/97054477/197625715-16f59696-a16b-4937-a7eb-0b7dc071ded7.png">
 
-<img width="1320" alt="details page 1 done" src="https://user-images.githubusercontent.com/97054477/197625805-a2678d38-4e40-418a-882e-1d0c20b6fcbb.png">
+<img width="867" alt="details page done" src="https://user-images.githubusercontent.com/97054477/197625925-baf92b37-b25e-4da8-9f87-57f44733ea45.png">
+
 
 <img width="875" alt="details page 2 done" src="https://user-images.githubusercontent.com/97054477/197625729-122b76ec-ac9b-468d-a55f-4a0fa6ee58fa.png">
 
