@@ -2,7 +2,7 @@ Welcome to the EventBass wiki!
 
 [EventBass](https://eventbass.herokuapp.com/) is a clone of the EventBrite web application. This version allows users to browse events, create event postings, and comment on other User's Events. 
 
-* [Gulp Live Link](https://eventbass.herokuapp.com/)
+* [EventBass Live Link](https://eventbass.herokuapp.com/)
 * [Database Schema](https://github.com/tbluher14/EventBass/wiki/Database-Schema)
 * [MVP Features](https://github.com/tbluher14/EventBass/wiki/MVP-Features)
 * [React State Shape]()
