@@ -13,8 +13,16 @@
 
 <img width="867" alt="details page done" src="https://user-images.githubusercontent.com/97054477/197625925-baf92b37-b25e-4da8-9f87-57f44733ea45.png">
 
-
 <img width="875" alt="details page 2 done" src="https://user-images.githubusercontent.com/97054477/197625729-122b76ec-ac9b-468d-a55f-4a0fa6ee58fa.png">
+
+
+
+## Splash Page: 
+
+<img width="1302" alt="Screen Shot 2022-10-24 at 2 27 42 PM" src="https://user-images.githubusercontent.com/97054477/197626935-0163c406-1ac4-4b9f-84d5-7758928ea692.png">
+
+<img width="1350" alt="Screen Shot 2022-10-24 at 2 27 35 PM" src="https://user-images.githubusercontent.com/97054477/197626948-4eade2f0-a81e-4531-89e9-e8b172e2050d.png">
+
 
 
 
