@@ -1,10 +1,10 @@
 
-| CRUD Features |   Events   | Comments |   Likes (Future)  | 
-| ------------- |:----------:|:--------:|:-----------------:|
-| CREATE        |      *     |    *     |         *         |        
-| READ          |      *     |    *     |         *         |       
-| UPDATE        |      *     |    *     |                   |         
-| DELETE        |      *     |    *     |         *         |         
+| CRUD Features |   Events   | Comments |   Likes (Future)  |  Categories (Future) |   
+| ------------- |:----------:|:--------:|:-----------------:|:---------------------:
+| CREATE        |      *     |    *     |         *         |           *          |
+| READ          |      *     |    *     |         *         |           *          |
+| UPDATE        |      *     |    *     |                   |                      |
+| DELETE        |      *     |    *     |         *         |                      |
 
 ---
 
@@ -41,6 +41,11 @@
 * [ CREATE ] : Logged-in users can "like" an Event to save it for later.
 * [ READ ] : Users can see how many "likes" an Event has from other Users.
 * [ DELETE ] : A logged-in user can "unlike" an Event. 
+
+## Categories/Tags:
+* [ CREATE ] : Logged-in users can add tags or categories to their Event.
+* [ READ ] : Users can choose tags or categories and see Event in those categories.
+
 
 ## Search / Filter
 
