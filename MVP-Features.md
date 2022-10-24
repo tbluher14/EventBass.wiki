@@ -35,7 +35,7 @@
 
 ---
 
-## Bonus Features: 
+## Future Features: 
 
 ## Likes:
 * [ CREATE ] : Logged-in users can "like" an Event to save it for later.
