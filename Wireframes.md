@@ -1,6 +1,6 @@
 ## Sign Up Page: 
 
-<img width="653" alt="signup done" src="https://user-images.githubusercontent.com/97054477/197625579-7a578fbb-44a0-4946-964c-de6ecc8d001b.png">
+<img width="653" alt="signup done" src="https://user-images.githubusercontent.com/97054477/197626244-4536cd9b-3f3b-4337-9b23-2c631713759d.png">
 
 ## Log In Page:
 
