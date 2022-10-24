@@ -1,10 +1,10 @@
 
-| CRUD Features |   Events   | Comments |   Likes   | 
-| ------------- |:----------:|:--------:|:---------:|
-| CREATE        |      *     |    *     |     *     |        
-| READ          |      *     |    *     |     *     |       
-| UPDATE        |      *     |    *     |           |         
-| DELETE        |      *     |    *     |     *     |         
+| CRUD Features |   Events   | Comments |   Likes (Future)  | 
+| ------------- |:----------:|:--------:|:-----------------:|
+| CREATE        |      *     |    *     |         *         |        
+| READ          |      *     |    *     |         *         |       
+| UPDATE        |      *     |    *     |                   |         
+| DELETE        |      *     |    *     |         *         |         
 
 ---
 
