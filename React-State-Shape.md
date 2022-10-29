@@ -1,3 +1,4 @@
+```
 store = {
   session: {
     user: {
@@ -23,3 +24,4 @@ store = {
     }
   }
 }
+```
